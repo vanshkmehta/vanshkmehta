@@ -1,44 +1,36 @@
-Hi 👋 My name is Vanshit Mehta
-==============================
+# Vansh Mehta
 
-Backend Developer (Trying for FullStack Now)
--------------------------------------------------------
+**Backend engineer. I build it, break it, explain it.**
 
-Developing since half a decade , learning attitude .<br>
-I'm decent in DS/Algo , probably by the time you are reading this I would have become better :)<br>
+I build backend systems for a living: quota engines, async order pipelines and disaster-recovery APIs for a large-scale cloud platform in India. Outside work I rebuild famous software from scratch, break it on purpose, and explain what I learned on YouTube.
 
-* 🌍  I'm based in India
-* ✉️  You can contact me at [vanshkmehta08@gmail.com](mailto:vanshkmehta08@gmail.com)
-* 🧠  Exploring the Fast Changing world of Software.
-* ⚡  Apple had Steve Jobs then came Eric Bachman 🤣
+[YouTube](https://youtube.com/@vanshkmehta) · [LinkedIn](https://www.linkedin.com/in/vanshkmehta) · [X](https://x.com/vanshkmehta) · [Website](https://vanshkmehta.dev) · [Email](mailto:vanshkmehta08@gmail.com)
 
-### Begginer Skills
+---
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a>
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-</p>
+## Build your own famous product
 
-### Strong Skills
+One product a week. I build its core, measure it, break it, and fix it on camera.
 
-<p align="left">
-<a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="Javascript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
+| Build | What it covers | Status |
+|---|---|---|
+| Git | Content-addressed storage, commits, branches | In progress |
+| Postman | HTTP clients, request collections, test runners | Planned |
+| A database | Storage engine, B+ trees, write-ahead log, MVCC | Planned |
+| Redis | In-memory data structures, TTL, persistence, pub/sub | Planned |
+| More every week | From distributed queues to an AI coding assistant | Planned |
 
-### Socials
+Every repo has: a diagram, one-command setup, real benchmarks, and the video that explains it.
 
-<p align="left"> 
-<a href="http://www.instagram.com/vanshitkmehta" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a> 
-<a href="https://www.linkedin.com/in/vanshitmehta" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> 
-</p>
+## What I work with
 
-### Support Me
+**Daily:** Java · Spring Boot · PostgreSQL · Oracle · Redis · RabbitMQ · Docker
+**Learning in public:** Kafka · AWS · System design · Python for AI
 
-If you find me interesting . Connect with me , let's collaborate and build 💯
+## Latest videos
+
+Coming Soon
+
+---
+
+If you like building things to understand them, follow along. Ideas for the next build are always welcome.
